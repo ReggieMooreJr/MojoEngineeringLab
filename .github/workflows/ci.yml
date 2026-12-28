@@ -15,11 +15,15 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
       - run: python -m unittest discover -s tests -v
+      - run: node --check public/app.js
       - name: Package public assets
         run: |
           mkdir -p dist
-          cp public/index.html public/styles.css dist/
+          cp public/index.html public/styles.css public/app.js dist/
       - uses: actions/upload-artifact@v4
         with:
           name: mojo-site
