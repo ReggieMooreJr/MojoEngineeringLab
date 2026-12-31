@@ -1,4 +1,6 @@
-# MOJO Engineering Lab
+# Mojo Engineering Hub
+
+**Project reference:** [Mojo Engineering Hub](docs/ENGINEERING_HUB.md)
 
 Independent engineering portfolio by Reginald L. Moore Jr. This sanitized baseline replaces the inherited holiday application. Planned modules: AI engineering, quality automation, security, e-commerce, data engineering and SRE. Only implemented and tested capabilities should be described as complete.
 
