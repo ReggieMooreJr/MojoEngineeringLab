@@ -11,3 +11,6 @@ Run `python -m http.server 8000 --directory public` and open http://localhost:80
 Feature branches are reviewed through pull requests. CI validates and packages only `public/`. Deployment is intentionally disabled until independent environments, credentials and approvals are configured. Never use family-site endpoints or data.
 
 See [roadmap](docs/ROADMAP.md) and [security policy](SECURITY.md).
+
+## Engineering review standards
+Proposed [Engineering Quality Scorecard](docs/engineering-standards/ENGINEERING_SCORECARD.md): target 95/100 with evidence-based reviews and mandatory blocking gates. Business or technical changes must update this README and link relevant technical documentation; otherwise explain why not in the PR. Automated enforcement is not yet implemented.
