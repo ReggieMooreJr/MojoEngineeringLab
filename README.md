@@ -1,12 +1,14 @@
-# Moore-Ross Family Christmas
+# Mojo Labs Play Ground Repo
 
-**Owner:** Reginald L. Moore Jr. | Updated: 2026-12-27
+**Owner:** Reginald L. Moore Jr. | Updated: 2026-12-
 
-A family holiday website and engineering portfolio spanning frontend development, data engineering, cloud, AI, quality, reliability and controlled delivery.
+
+A mportfolio spanning frontend development, data engineering, cloud, AI, quality, reliability and controlled delivery.
 
 ## Current repository status
 
-The site includes home/slideshow, Pick’em, rules, calendar, Santa letters and deals. Shared CSS and JavaScript preserve the holiday theme. The homepage includes synthesized public-domain Jingle Bells playback/download and authenticated GitHub Actions health-check launch links. Pick entries remain browser-local; calendar code references Supabase events and local fallback; the Python Flask review backend reads Google Sheets and stores AI reports. These are separate data paths, not a verified synchronized database.
+The site includes different examples
+of engineering methodologies that I recenty or exploring.
 
 Render configuration targets dev with a persistent review disk; Surge preview and production workflows exist. Node.js 24 is the required automation runtime. Production health monitoring code exercises isolated browser CRUD, images and music; SMS delivery and schedule execution remain unverified. The intended owner SMS secret is PRODHC_NUM; never publish secret values.
 
